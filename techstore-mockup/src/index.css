@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  --negro-primario: #000000;
+  --blanco-secundario: #ffffff;
+  --fondo-color: #333;
+  --text-color: #1f1f1f;
+  --text-claro: #666;
+  --border-color: #e0e0e0;
+  --star-color: #ffc107;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--blanco-secundario);
+  color: var(--text-color);
+  padding-top: 80px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: 'Roboto', sans-serif;
+}
